@@ -1,0 +1,1585 @@
+{
+ "sets": [
+  {
+   "id": "academic",
+   "title": "Academic writing",
+   "blurb": "Words that make essays, reports and papers sound precise.",
+   "words": [
+    "analyse",
+    "assess",
+    "assume",
+    "coherent",
+    "comprehensive",
+    "consistent",
+    "constrain",
+    "contradict",
+    "crucial",
+    "derive",
+    "discrepancy",
+    "distinct",
+    "empirical",
+    "emphasise",
+    "evaluate",
+    "evident",
+    "explicit",
+    "feasible",
+    "hypothesis",
+    "implication",
+    "inherent",
+    "infer",
+    "integrate",
+    "interpret",
+    "justify",
+    "notion",
+    "objective",
+    "outcome",
+    "paradigm",
+    "phenomenon",
+    "plausible",
+    "precise",
+    "predominantly",
+    "preliminary",
+    "rigorous",
+    "robust",
+    "scrutiny",
+    "significant",
+    "subsequent",
+    "substantial",
+    "synthesise",
+    "tentative",
+    "thereby",
+    "underlying",
+    "validate",
+    "variable",
+    "viable",
+    "conversely"
+   ]
+  },
+  {
+   "id": "speaking",
+   "title": "Speaking & presentations",
+   "blurb": "Words that make talks, lectures and interviews clearer and livelier.",
+   "words": [
+    "articulate",
+    "captivate",
+    "clarify",
+    "compelling",
+    "concise",
+    "convey",
+    "elaborate",
+    "eloquent",
+    "emphatic",
+    "engaging",
+    "enthusiasm",
+    "exemplify",
+    "highlight",
+    "illustrate",
+    "insight",
+    "memorable",
+    "persuade",
+    "pivotal",
+    "poignant",
+    "profound",
+    "reiterate",
+    "resonate",
+    "spontaneous",
+    "striking",
+    "succinct",
+    "summarise",
+    "vivid",
+    "anecdote",
+    "candid",
+    "digress"
+   ]
+  },
+  {
+   "id": "workplace",
+   "title": "Workplace & email",
+   "blurb": "Polite, clear words for emails, meetings and reports.",
+   "words": [
+    "acknowledge",
+    "allocate",
+    "collaborate",
+    "commence",
+    "comply",
+    "consensus",
+    "coordinate",
+    "delegate",
+    "diligent",
+    "expedite",
+    "facilitate",
+    "implement",
+    "initiative",
+    "liaise",
+    "mandatory",
+    "negotiate",
+    "obligation",
+    "optimise",
+    "prioritise",
+    "proactive",
+    "prompt",
+    "pursuant",
+    "reconcile",
+    "redundant",
+    "reimburse",
+    "stakeholder",
+    "streamline",
+    "tentatively",
+    "transparent",
+    "viable"
+   ]
+  },
+  {
+   "id": "describing",
+   "title": "Describing people & ideas",
+   "blurb": "Precise words for character, quality and opinion.",
+   "words": [
+    "ambiguous",
+    "astute",
+    "benevolent",
+    "complacent",
+    "conscientious",
+    "credible",
+    "cynical",
+    "frugal",
+    "gregarious",
+    "humble",
+    "impartial",
+    "indifferent",
+    "innovative",
+    "lucid",
+    "meticulous",
+    "mundane",
+    "nostalgic",
+    "obsolete",
+    "optimistic",
+    "pragmatic",
+    "prudent",
+    "radical",
+    "resilient",
+    "sceptical",
+    "tenacious",
+    "versatile",
+    "vigilant",
+    "witty",
+    "zealous"
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Exam level (CAT, GRE, IELTS)",
+   "blurb": "Harder words that appear in competitive exams and good journalism.",
+   "words": [
+    "aberration",
+    "alleviate",
+    "ameliorate",
+    "anomaly",
+    "arbitrary",
+    "ascertain",
+    "audacious",
+    "belligerent",
+    "cacophony",
+    "capricious",
+    "circumvent",
+    "conundrum",
+    "corroborate",
+    "debilitate",
+    "deleterious",
+    "ephemeral",
+    "equivocal",
+    "exacerbate",
+    "fastidious",
+    "gregarious",
+    "impetuous",
+    "incessant",
+    "inexorable",
+    "innocuous",
+    "lethargic",
+    "magnanimous",
+    "mitigate",
+    "nonchalant",
+    "obfuscate",
+    "ostentatious",
+    "paucity",
+    "pernicious",
+    "precarious",
+    "prolific",
+    "quintessential",
+    "recalcitrant",
+    "reticent",
+    "sagacious",
+    "superfluous",
+    "ubiquitous",
+    "vindicate",
+    "volatile"
+   ]
+  }
+ ],
+ "upgrades": [
+  {
+   "weak": "very good",
+   "better": [
+    "excellent",
+    "outstanding",
+    "superb"
+   ],
+   "note": "praise"
+  },
+  {
+   "weak": "very bad",
+   "better": [
+    "dreadful",
+    "terrible",
+    "poor"
+   ],
+   "note": "criticism"
+  },
+  {
+   "weak": "very big",
+   "better": [
+    "huge",
+    "enormous",
+    "vast"
+   ],
+   "note": "size"
+  },
+  {
+   "weak": "very small",
+   "better": [
+    "tiny",
+    "minute",
+    "minuscule"
+   ],
+   "note": "size"
+  },
+  {
+   "weak": "very important",
+   "better": [
+    "crucial",
+    "essential",
+    "vital"
+   ],
+   "note": "priority"
+  },
+  {
+   "weak": "very difficult",
+   "better": [
+    "challenging",
+    "demanding",
+    "arduous"
+   ],
+   "note": "effort"
+  },
+  {
+   "weak": "very easy",
+   "better": [
+    "effortless",
+    "simple",
+    "straightforward"
+   ],
+   "note": "effort"
+  },
+  {
+   "weak": "very happy",
+   "better": [
+    "delighted",
+    "thrilled",
+    "overjoyed"
+   ],
+   "note": "feeling"
+  },
+  {
+   "weak": "very sad",
+   "better": [
+    "heartbroken",
+    "dejected",
+    "sorrowful"
+   ],
+   "note": "feeling"
+  },
+  {
+   "weak": "very tired",
+   "better": [
+    "exhausted",
+    "drained",
+    "worn out"
+   ],
+   "note": "feeling"
+  },
+  {
+   "weak": "very angry",
+   "better": [
+    "furious",
+    "livid",
+    "enraged"
+   ],
+   "note": "feeling"
+  },
+  {
+   "weak": "very scared",
+   "better": [
+    "terrified",
+    "petrified",
+    "alarmed"
+   ],
+   "note": "feeling"
+  },
+  {
+   "weak": "very clear",
+   "better": [
+    "obvious",
+    "evident",
+    "lucid"
+   ],
+   "note": "clarity"
+  },
+  {
+   "weak": "very fast",
+   "better": [
+    "rapid",
+    "swift",
+    "brisk"
+   ],
+   "note": "speed"
+  },
+  {
+   "weak": "very slow",
+   "better": [
+    "sluggish",
+    "gradual",
+    "unhurried"
+   ],
+   "note": "speed"
+  },
+  {
+   "weak": "very old",
+   "better": [
+    "ancient",
+    "aged",
+    "antique"
+   ],
+   "note": "age"
+  },
+  {
+   "weak": "very new",
+   "better": [
+    "novel",
+    "cutting-edge",
+    "brand-new"
+   ],
+   "note": "age"
+  },
+  {
+   "weak": "very careful",
+   "better": [
+    "meticulous",
+    "cautious",
+    "thorough"
+   ],
+   "note": "care"
+  },
+  {
+   "weak": "very interesting",
+   "better": [
+    "fascinating",
+    "intriguing",
+    "compelling"
+   ],
+   "note": "interest"
+  },
+  {
+   "weak": "very boring",
+   "better": [
+    "tedious",
+    "dull",
+    "monotonous"
+   ],
+   "note": "interest"
+  },
+  {
+   "weak": "very beautiful",
+   "better": [
+    "stunning",
+    "gorgeous",
+    "exquisite"
+   ],
+   "note": "appearance"
+  },
+  {
+   "weak": "very much",
+   "better": [
+    "greatly",
+    "deeply",
+    "immensely"
+   ],
+   "note": "degree"
+  },
+  {
+   "weak": "really good",
+   "better": [
+    "excellent",
+    "impressive",
+    "first-rate"
+   ],
+   "note": "praise"
+  },
+  {
+   "weak": "a lot of",
+   "better": [
+    "many",
+    "numerous",
+    "a wealth of"
+   ],
+   "note": "quantity"
+  },
+  {
+   "weak": "lots of",
+   "better": [
+    "many",
+    "plenty of",
+    "abundant"
+   ],
+   "note": "quantity"
+  },
+  {
+   "weak": "good",
+   "better": [
+    "effective",
+    "valuable",
+    "sound"
+   ],
+   "note": "quality (say what kind of good)"
+  },
+  {
+   "weak": "bad",
+   "better": [
+    "poor",
+    "harmful",
+    "flawed"
+   ],
+   "note": "quality (say what kind of bad)"
+  },
+  {
+   "weak": "nice",
+   "better": [
+    "pleasant",
+    "thoughtful",
+    "kind"
+   ],
+   "note": "tone"
+  },
+  {
+   "weak": "thing",
+   "better": [
+    "factor",
+    "issue",
+    "aspect",
+    "item"
+   ],
+   "note": "vagueness"
+  },
+  {
+   "weak": "things",
+   "better": [
+    "factors",
+    "issues",
+    "aspects",
+    "items"
+   ],
+   "note": "vagueness"
+  },
+  {
+   "weak": "stuff",
+   "better": [
+    "material",
+    "content",
+    "items"
+   ],
+   "note": "vagueness"
+  },
+  {
+   "weak": "get",
+   "better": [
+    "obtain",
+    "receive",
+    "earn",
+    "become"
+   ],
+   "note": "verb choice"
+  },
+  {
+   "weak": "got",
+   "better": [
+    "obtained",
+    "received",
+    "earned",
+    "became"
+   ],
+   "note": "verb choice"
+  },
+  {
+   "weak": "big",
+   "better": [
+    "major",
+    "significant",
+    "large-scale"
+   ],
+   "note": "size or importance"
+  },
+  {
+   "weak": "so many",
+   "better": [
+    "countless",
+    "numerous",
+    "a great many"
+   ],
+   "note": "quantity"
+  },
+  {
+   "weak": "kind of",
+   "better": [
+    "somewhat",
+    "rather",
+    "fairly"
+   ],
+   "note": "hedging"
+  },
+  {
+   "weak": "sort of",
+   "better": [
+    "somewhat",
+    "rather",
+    "fairly"
+   ],
+   "note": "hedging"
+  },
+  {
+   "weak": "basically",
+   "better": [
+    "essentially",
+    "in short",
+    "(often best deleted)"
+   ],
+   "note": "filler"
+  },
+  {
+   "weak": "actually",
+   "better": [
+    "in fact",
+    "(often best deleted)"
+   ],
+   "note": "filler"
+  },
+  {
+   "weak": "obviously",
+   "better": [
+    "clearly",
+    "evidently",
+    "(often best deleted)"
+   ],
+   "note": "filler"
+  },
+  {
+   "weak": "in order to",
+   "better": [
+    "to"
+   ],
+   "note": "wordiness"
+  },
+  {
+   "weak": "due to the fact that",
+   "better": [
+    "because"
+   ],
+   "note": "wordiness"
+  },
+  {
+   "weak": "at this point in time",
+   "better": [
+    "now",
+    "currently"
+   ],
+   "note": "wordiness"
+  },
+  {
+   "weak": "in spite of the fact that",
+   "better": [
+    "although"
+   ],
+   "note": "wordiness"
+  },
+  {
+   "weak": "it is important to note that",
+   "better": [
+    "note that",
+    "(often best deleted)"
+   ],
+   "note": "wordiness"
+  },
+  {
+   "weak": "a large number of",
+   "better": [
+    "many",
+    "numerous"
+   ],
+   "note": "wordiness"
+  },
+  {
+   "weak": "each and every",
+   "better": [
+    "each",
+    "every"
+   ],
+   "note": "wordiness"
+  }
+ ],
+ "nuance": [
+  {
+   "s": "The ___ Thar desert stretches across two countries.",
+   "o": [
+    "vast",
+    "big",
+    "heavy"
+   ],
+   "a": "vast",
+   "why": "Vast suits wide open spaces; big is plain; heavy is about weight."
+  },
+  {
+   "s": "She gave a ___ answer: one sentence, nothing wasted.",
+   "o": [
+    "succinct",
+    "short",
+    "abrupt"
+   ],
+   "a": "succinct",
+   "why": "Succinct is brief and complete; abrupt suggests rudely cut off."
+  },
+  {
+   "s": "He was ___ about the risks and told us everything.",
+   "o": [
+    "candid",
+    "blunt",
+    "rude"
+   ],
+   "a": "candid",
+   "why": "Candid is honest in a good way; blunt can sound harsh; rude is impolite."
+  },
+  {
+   "s": "The ___ smell of jasmine filled the room.",
+   "o": [
+    "fragrant",
+    "smelly",
+    "strong"
+   ],
+   "a": "fragrant",
+   "why": "Fragrant means pleasant-smelling; smelly is unpleasant."
+  },
+  {
+   "s": "The report was ___, covering every department.",
+   "o": [
+    "comprehensive",
+    "long",
+    "complicated"
+   ],
+   "a": "comprehensive",
+   "why": "Comprehensive means it covers everything; long only means many pages."
+  },
+  {
+   "s": "We need a ___ plan that works with the money we have.",
+   "o": [
+    "pragmatic",
+    "cheap",
+    "idealistic"
+   ],
+   "a": "pragmatic",
+   "why": "Pragmatic means practical and realistic."
+  },
+  {
+   "s": "The minister's ___ reply left everyone unsure of his view.",
+   "o": [
+    "ambiguous",
+    "vague",
+    "wrong"
+   ],
+   "a": "ambiguous",
+   "why": "Ambiguous means open to two readings; vague means unclear and imprecise. Both fit; ambiguous is sharper here."
+  },
+  {
+   "s": "Constant criticism can ___ a student's confidence.",
+   "o": [
+    "undermine",
+    "reduce",
+    "break"
+   ],
+   "a": "undermine",
+   "why": "Undermine means weaken gradually, often from below; it is the natural word with confidence."
+  },
+  {
+   "s": "The new evidence ___ her claim that the data were fake.",
+   "o": [
+    "refuted",
+    "denied",
+    "rejected"
+   ],
+   "a": "refuted",
+   "why": "Refute means prove wrong with evidence; deny only means say it is false."
+  },
+  {
+   "s": "He is ___: he checks every reference twice.",
+   "o": [
+    "meticulous",
+    "slow",
+    "fussy"
+   ],
+   "a": "meticulous",
+   "why": "Meticulous is careful in a positive way; fussy is mildly negative."
+  },
+  {
+   "s": "Prices rose ___ after the floods.",
+   "o": [
+    "sharply",
+    "highly",
+    "hugely"
+   ],
+   "a": "sharply",
+   "why": "Prices rise or fall sharply; highly is used with adjectives (highly likely)."
+  },
+  {
+   "s": "The film's ending was deeply ___; many people cried.",
+   "o": [
+    "moving",
+    "emotional",
+    "sad"
+   ],
+   "a": "moving",
+   "why": "Moving means it stirs emotion in the viewer; emotional often describes a person."
+  },
+  {
+   "s": "Please ___ the meeting to Thursday.",
+   "o": [
+    "postpone",
+    "delay",
+    "cancel"
+   ],
+   "a": "postpone",
+   "why": "Postpone means move to a later date on purpose; delay can be accidental."
+  },
+  {
+   "s": "Her argument was ___ and hard to dispute.",
+   "o": [
+    "compelling",
+    "loud",
+    "forceful"
+   ],
+   "a": "compelling",
+   "why": "Compelling means convincing; forceful is about the manner."
+  },
+  {
+   "s": "The old building is in a ___ condition and may collapse.",
+   "o": [
+    "precarious",
+    "bad",
+    "dangerous"
+   ],
+   "a": "precarious",
+   "why": "Precarious means unstable and likely to fall or fail."
+  },
+  {
+   "s": "He made a ___ effort to finish the thesis on time.",
+   "o": [
+    "concerted",
+    "big",
+    "strong"
+   ],
+   "a": "concerted",
+   "why": "Concerted effort is a fixed phrase: a determined, organised effort."
+  },
+  {
+   "s": "The two theories are ___: both can be true at once.",
+   "o": [
+    "compatible",
+    "similar",
+    "same"
+   ],
+   "a": "compatible",
+   "why": "Compatible means able to exist together; similar means alike."
+  },
+  {
+   "s": "Rain is ___ in Cherrapunji.",
+   "o": [
+    "frequent",
+    "regular",
+    "common"
+   ],
+   "a": "frequent",
+   "why": "Frequent describes how often events happen."
+  },
+  {
+   "s": "She showed great ___ in raising three children alone.",
+   "o": [
+    "resilience",
+    "strength",
+    "power"
+   ],
+   "a": "resilience",
+   "why": "Resilience is the ability to recover from hardship."
+  },
+  {
+   "s": "The data ___ a link between sleep and marks.",
+   "o": [
+    "suggest",
+    "prove",
+    "tell"
+   ],
+   "a": "suggest",
+   "why": "One study rarely proves; suggest is the honest, academic verb."
+  },
+  {
+   "s": "His ___ remarks offended the guests.",
+   "o": [
+    "tactless",
+    "honest",
+    "direct"
+   ],
+   "a": "tactless",
+   "why": "Tactless means saying things that upset people through lack of care."
+  },
+  {
+   "s": "We ___ the budget to cover two more projects.",
+   "o": [
+    "stretched",
+    "increased",
+    "extended"
+   ],
+   "a": "stretched",
+   "why": "Stretch a budget means make it cover more than planned."
+  },
+  {
+   "s": "The speaker's ___ voice kept us awake.",
+   "o": [
+    "animated",
+    "loud",
+    "fast"
+   ],
+   "a": "animated",
+   "why": "Animated means lively and full of energy."
+  },
+  {
+   "s": "Social media trends are ___; they vanish in a week.",
+   "o": [
+    "ephemeral",
+    "short",
+    "fast"
+   ],
+   "a": "ephemeral",
+   "why": "Ephemeral means lasting a very short time."
+  },
+  {
+   "s": "The committee reached a ___ decision.",
+   "o": [
+    "unanimous",
+    "full",
+    "complete"
+   ],
+   "a": "unanimous",
+   "why": "Unanimous means everyone agreed."
+  },
+  {
+   "s": "He ___ the main points at the end of the lecture.",
+   "o": [
+    "recapped",
+    "repeated",
+    "copied"
+   ],
+   "a": "recapped",
+   "why": "Recap means briefly sum up again; repeat means say the same again."
+  },
+  {
+   "s": "The policy had ___ consequences that nobody planned.",
+   "o": [
+    "unintended",
+    "unknown",
+    "unwanted"
+   ],
+   "a": "unintended",
+   "why": "Unintended consequences is the standard phrase."
+  },
+  {
+   "s": "The town is ___ for its handloom sarees.",
+   "o": [
+    "renowned",
+    "known",
+    "famous"
+   ],
+   "a": "renowned",
+   "why": "Renowned is a formal, strong version of famous."
+  },
+  {
+   "s": "Learning a language requires ___ practice.",
+   "o": [
+    "consistent",
+    "constant",
+    "continuous"
+   ],
+   "a": "consistent",
+   "why": "Consistent means regular; constant means without stopping."
+  },
+  {
+   "s": "Her face was ___ when she heard the result.",
+   "o": [
+    "radiant",
+    "bright",
+    "light"
+   ],
+   "a": "radiant",
+   "why": "Radiant describes a face glowing with happiness."
+  }
+ ],
+ "roots": [
+  {
+   "root": "bene",
+   "meaning": "good, well",
+   "words": [
+    "benefit",
+    "benevolent",
+    "beneficial",
+    "benefactor"
+   ]
+  },
+  {
+   "root": "bio",
+   "meaning": "life",
+   "words": [
+    "biology",
+    "biography",
+    "antibiotic",
+    "biodiversity"
+   ]
+  },
+  {
+   "root": "chron",
+   "meaning": "time",
+   "words": [
+    "chronic",
+    "chronology",
+    "synchronize",
+    "chronicle"
+   ]
+  },
+  {
+   "root": "cred",
+   "meaning": "believe",
+   "words": [
+    "credible",
+    "incredible",
+    "credit",
+    "credential"
+   ]
+  },
+  {
+   "root": "dict",
+   "meaning": "say, speak",
+   "words": [
+    "predict",
+    "contradict",
+    "dictate",
+    "verdict"
+   ]
+  },
+  {
+   "root": "duc, duct",
+   "meaning": "lead",
+   "words": [
+    "conduct",
+    "deduce",
+    "induce",
+    "educate"
+   ]
+  },
+  {
+   "root": "fid",
+   "meaning": "faith, trust",
+   "words": [
+    "confident",
+    "fidelity",
+    "confide"
+   ]
+  },
+  {
+   "root": "flect, flex",
+   "meaning": "bend",
+   "words": [
+    "reflect",
+    "flexible",
+    "deflect",
+    "inflection"
+   ]
+  },
+  {
+   "root": "graph, gram",
+   "meaning": "write",
+   "words": [
+    "autograph",
+    "paragraph",
+    "grammar",
+    "telegram"
+   ]
+  },
+  {
+   "root": "ject",
+   "meaning": "throw",
+   "words": [
+    "reject",
+    "project",
+    "inject",
+    "eject"
+   ]
+  },
+  {
+   "root": "jud, jur",
+   "meaning": "law, judge",
+   "words": [
+    "judicial",
+    "prejudice",
+    "jury",
+    "jurisdiction"
+   ]
+  },
+  {
+   "root": "loc",
+   "meaning": "place",
+   "words": [
+    "locate",
+    "local",
+    "relocate",
+    "allocate"
+   ]
+  },
+  {
+   "root": "log, logy",
+   "meaning": "word, study",
+   "words": [
+    "dialogue",
+    "logic",
+    "psychology",
+    "ecology"
+   ]
+  },
+  {
+   "root": "luc, lum",
+   "meaning": "light",
+   "words": [
+    "lucid",
+    "illuminate",
+    "luminous",
+    "elucidate"
+   ]
+  },
+  {
+   "root": "mal",
+   "meaning": "bad",
+   "words": [
+    "malfunction",
+    "malnutrition",
+    "malicious",
+    "malpractice"
+   ]
+  },
+  {
+   "root": "manu",
+   "meaning": "hand",
+   "words": [
+    "manual",
+    "manuscript",
+    "manufacture",
+    "manipulate"
+   ]
+  },
+  {
+   "root": "mit, miss",
+   "meaning": "send",
+   "words": [
+    "transmit",
+    "submit",
+    "mission",
+    "emit"
+   ]
+  },
+  {
+   "root": "mort",
+   "meaning": "death",
+   "words": [
+    "mortal",
+    "immortal",
+    "mortality",
+    "mortgage"
+   ]
+  },
+  {
+   "root": "nov",
+   "meaning": "new",
+   "words": [
+    "novel",
+    "innovate",
+    "renovate",
+    "novice"
+   ]
+  },
+  {
+   "root": "omni",
+   "meaning": "all",
+   "words": [
+    "omnipresent",
+    "omnivore",
+    "omniscient"
+   ]
+  },
+  {
+   "root": "pathy, path",
+   "meaning": "feeling, suffering",
+   "words": [
+    "empathy",
+    "sympathy",
+    "apathy",
+    "pathetic"
+   ]
+  },
+  {
+   "root": "ped, pod",
+   "meaning": "foot",
+   "words": [
+    "pedal",
+    "pedestrian",
+    "tripod",
+    "expedite"
+   ]
+  },
+  {
+   "root": "pend, pens",
+   "meaning": "hang, weigh",
+   "words": [
+    "pending",
+    "suspend",
+    "pendulum",
+    "dependent"
+   ]
+  },
+  {
+   "root": "phil",
+   "meaning": "love",
+   "words": [
+    "philosophy",
+    "philanthropy",
+    "bibliophile"
+   ]
+  },
+  {
+   "root": "phon",
+   "meaning": "sound",
+   "words": [
+    "telephone",
+    "symphony",
+    "phonetics",
+    "microphone"
+   ]
+  },
+  {
+   "root": "port",
+   "meaning": "carry",
+   "words": [
+    "transport",
+    "portable",
+    "export",
+    "import"
+   ]
+  },
+  {
+   "root": "rupt",
+   "meaning": "break",
+   "words": [
+    "erupt",
+    "interrupt",
+    "bankrupt",
+    "disrupt"
+   ]
+  },
+  {
+   "root": "scrib, script",
+   "meaning": "write",
+   "words": [
+    "describe",
+    "prescription",
+    "manuscript",
+    "inscribe"
+   ]
+  },
+  {
+   "root": "sequ, secu",
+   "meaning": "follow",
+   "words": [
+    "sequence",
+    "consequence",
+    "subsequent",
+    "consecutive"
+   ]
+  },
+  {
+   "root": "spect, spic",
+   "meaning": "look",
+   "words": [
+    "inspect",
+    "spectator",
+    "perspective",
+    "conspicuous"
+   ]
+  },
+  {
+   "root": "struct",
+   "meaning": "build",
+   "words": [
+    "construct",
+    "structure",
+    "instruct",
+    "obstruct"
+   ]
+  },
+  {
+   "root": "tele",
+   "meaning": "far",
+   "words": [
+    "telescope",
+    "television",
+    "telepathy",
+    "teleport"
+   ]
+  },
+  {
+   "root": "ten, tain",
+   "meaning": "hold",
+   "words": [
+    "retain",
+    "tenant",
+    "sustain",
+    "tenacious"
+   ]
+  },
+  {
+   "root": "tract",
+   "meaning": "pull, drag",
+   "words": [
+    "attract",
+    "extract",
+    "distract",
+    "tractor"
+   ]
+  },
+  {
+   "root": "vers, vert",
+   "meaning": "turn",
+   "words": [
+    "reverse",
+    "convert",
+    "divert",
+    "versatile"
+   ]
+  },
+  {
+   "root": "vid, vis",
+   "meaning": "see",
+   "words": [
+    "video",
+    "vision",
+    "evident",
+    "visible"
+   ]
+  },
+  {
+   "root": "voc, vok",
+   "meaning": "call, voice",
+   "words": [
+    "vocal",
+    "advocate",
+    "provoke",
+    "vocabulary"
+   ]
+  },
+  {
+   "root": "anti",
+   "meaning": "against",
+   "words": [
+    "antidote",
+    "antibody",
+    "antisocial",
+    "antithesis"
+   ]
+  },
+  {
+   "root": "circum",
+   "meaning": "around",
+   "words": [
+    "circumference",
+    "circumstance",
+    "circumvent"
+   ]
+  },
+  {
+   "root": "contra",
+   "meaning": "against",
+   "words": [
+    "contradict",
+    "contrary",
+    "contrast",
+    "contraband"
+   ]
+  },
+  {
+   "root": "hyper",
+   "meaning": "over, above",
+   "words": [
+    "hyperactive",
+    "hyperbole",
+    "hypertension"
+   ]
+  },
+  {
+   "root": "inter",
+   "meaning": "between",
+   "words": [
+    "interact",
+    "interrupt",
+    "international",
+    "intervene"
+   ]
+  },
+  {
+   "root": "micro",
+   "meaning": "small",
+   "words": [
+    "microscope",
+    "microbe",
+    "microcosm"
+   ]
+  },
+  {
+   "root": "poly",
+   "meaning": "many",
+   "words": [
+    "polygon",
+    "polyglot",
+    "polymer",
+    "monopoly"
+   ]
+  },
+  {
+   "root": "sub",
+   "meaning": "under",
+   "words": [
+    "submarine",
+    "subtle",
+    "subordinate",
+    "subconscious"
+   ]
+  },
+  {
+   "root": "trans",
+   "meaning": "across",
+   "words": [
+    "transfer",
+    "transparent",
+    "transform",
+    "transit"
+   ]
+  },
+  {
+   "root": "-cide",
+   "meaning": "kill",
+   "words": [
+    "pesticide",
+    "homicide",
+    "insecticide"
+   ]
+  },
+  {
+   "root": "-phobia",
+   "meaning": "fear",
+   "words": [
+    "claustrophobia",
+    "hydrophobia",
+    "xenophobia"
+   ]
+  },
+  {
+   "root": "-ology",
+   "meaning": "study of",
+   "words": [
+    "sociology",
+    "geology",
+    "theology"
+   ]
+  },
+  {
+   "root": "-able, -ible",
+   "meaning": "can be done",
+   "words": [
+    "readable",
+    "visible",
+    "credible",
+    "edible"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "say_not": "discuss about",
+   "say": "discuss",
+   "why": "Discuss already means talk about. 'We discussed the plan.'"
+  },
+  {
+   "say_not": "revert back",
+   "say": "reply / get back to you",
+   "why": "Revert means go back to an earlier state; in emails, write 'I will reply' or 'get back to you'."
+  },
+  {
+   "say_not": "do the needful",
+   "say": "please do what is needed / please send the form",
+   "why": "Say exactly what you need. It is clearer and sounds less formulaic."
+  },
+  {
+   "say_not": "prepone",
+   "say": "bring forward / move earlier",
+   "why": "Prepone is common in India but not understood everywhere."
+  },
+  {
+   "say_not": "pass out (of college)",
+   "say": "graduate",
+   "why": "Outside India, pass out means faint."
+  },
+  {
+   "say_not": "cousin brother / cousin sister",
+   "say": "cousin",
+   "why": "Cousin already covers both."
+  },
+  {
+   "say_not": "out of station",
+   "say": "out of town / away",
+   "why": "Out of station is mainly Indian English."
+  },
+  {
+   "say_not": "kindly",
+   "say": "please",
+   "why": "Kindly in every email sounds stiff; use please."
+  },
+  {
+   "say_not": "Myself Rahul",
+   "say": "I am Rahul / My name is Rahul",
+   "why": "Myself cannot be the subject of a sentence."
+  },
+  {
+   "say_not": "I am having a doubt",
+   "say": "I have a question",
+   "why": "Doubt in standard English means uncertainty or disbelief."
+  },
+  {
+   "say_not": "return back",
+   "say": "return",
+   "why": "Return already means go back."
+  },
+  {
+   "say_not": "reply back",
+   "say": "reply",
+   "why": "Reply already means respond."
+  },
+  {
+   "say_not": "repeat again",
+   "say": "repeat",
+   "why": "Repeat already means do again."
+  },
+  {
+   "say_not": "He is knowing the answer",
+   "say": "He knows the answer",
+   "why": "Know is not used in the -ing form for this meaning."
+  },
+  {
+   "say_not": "Today morning",
+   "say": "This morning",
+   "why": "Use this morning, this evening."
+  },
+  {
+   "say_not": "Updation",
+   "say": "Update",
+   "why": "Updation is not standard English."
+  },
+  {
+   "say_not": "Each and every",
+   "say": "Each / every",
+   "why": "One word is enough."
+  },
+  {
+   "say_not": "Order for food",
+   "say": "Order food",
+   "why": "Order takes the thing directly."
+  },
+  {
+   "say_not": "Explain me",
+   "say": "Explain to me",
+   "why": "Explain takes 'to' before the person."
+  },
+  {
+   "say_not": "Very much happy",
+   "say": "Very happy",
+   "why": "Very much goes with verbs ('I liked it very much')."
+  },
+  {
+   "say_not": "Since two years",
+   "say": "For two years",
+   "why": "Since is for a starting point (since 2023); for is for a length of time."
+  },
+  {
+   "say_not": "Mention about",
+   "say": "Mention",
+   "why": "Mention takes the thing directly."
+  },
+  {
+   "say_not": "Stress on",
+   "say": "Stress / emphasise",
+   "why": "As a verb: 'She stressed the deadline.'"
+  },
+  {
+   "say_not": "Good name",
+   "say": "Name",
+   "why": "'What is your good name?' sounds odd outside India; 'May I know your name?'"
+  }
+ ],
+ "topics": [
+  "Describe a teacher who changed how you think.",
+  "Should phones be allowed in classrooms? Take a side.",
+  "Explain your favourite festival to someone from another country.",
+  "What makes a good leader?",
+  "Describe a problem in your city and one way to fix it.",
+  "Talk about a book or film that surprised you.",
+  "Is online learning as good as learning in a classroom?",
+  "Describe a skill you learned the hard way.",
+  "What would you change about exams in India?",
+  "Explain how a mobile phone works to a child.",
+  "Talk about a time you failed and what you learned.",
+  "Should every student learn to code?",
+  "Describe your perfect weekend.",
+  "What is the best advice you have ever received?",
+  "Talk about the role of AI in jobs over the next ten years.",
+  "Describe a place in India everyone should visit.",
+  "Should college attendance be compulsory?",
+  "Talk about someone you admire who is not famous.",
+  "What makes a presentation memorable?",
+  "Describe your first day at college or at a new job.",
+  "Is social media making us more connected or more lonely?",
+  "Explain a hobby you would like to start.",
+  "What does success mean to you?",
+  "Talk about the importance of sleep for students.",
+  "Describe a tradition in your family.",
+  "Should cities ban private cars from the centre?",
+  "Talk about a decision you are glad you made.",
+  "What can schools do to reduce exam stress?",
+  "Describe a journey you will never forget.",
+  "Pitch an idea for a new app in one minute."
+ ]
+}
